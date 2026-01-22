@@ -1,0 +1,21 @@
+{
+    "dev": {
+        "django_settings": "savannah_ride.settings",
+        "profile_name": "default",
+        "project_name": "savannah-ride",
+        "runtime": "python3.9",
+        "s3_bucket": "zappa-deployments",
+        "aws_region": "us-east-1",
+        "keep_warm": false,
+        "aws_endpoint_urls": {
+            "s3": "http://localhost:4566",
+            "lambda": "http://localhost:4566",
+            "apigateway": "http://localhost:4566",
+            "iam": "http://localhost:4566",
+            "cloudformation": "http://localhost:4566",
+            "dynamodb": "http://localhost:4566",
+            "sts": "http://localhost:4566",
+            "events": "http://localhost:4566"
+        }
+    }
+}
